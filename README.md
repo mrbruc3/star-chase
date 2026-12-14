@@ -1,6 +1,6 @@
 # Star Chase
 
-A small browser space game. Chase an enemy ship, fire steerable rockets at it and dodge its rear cannon. One or two players, 60-second rounds, a Commodore 64 style game-over screen, and synthesized music and sound effects.
+A small browser space game. Chase an enemy ship, fire steerable rockets at it and dodge its rear cannon. One or two players, 60-second rounds with unlimited rockets, a Commodore 64 style game-over screen, and synthesized music and sound effects.
 
 ## Play
 
